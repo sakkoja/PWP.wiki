@@ -208,7 +208,7 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Our API implements the basics needed for storing, showing and signing up for events, it can be used e.g. on a website do display the events, or in a mobile application enabling users to create and modify events and share them to other users.
 
 
 

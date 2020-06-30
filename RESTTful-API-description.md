@@ -170,6 +170,8 @@ The API exposes:
 /event/{id}/time (GET)
 - get event time
 
+![API diagram](uploads/PWP20_API_DIAGRAM "API diagram")
+
 
 ## API uses
 ---

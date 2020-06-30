@@ -251,7 +251,9 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
+https://developer.mindsphere.io/apis/advanced-eventmanagement/api-eventmanagement-api-swagger-3-8-2.html
+This is an API similar to ours with a lot more resources, but same idea. The API is crud REST as it has the 4 basic operatios on different resources each identified by URL.
 
 
 

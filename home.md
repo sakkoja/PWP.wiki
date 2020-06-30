@@ -1,9 +1,8 @@
-|**Programmable Web Project** <br/>   *Spring 2020*||
+|**Programmable Web Project** <br/>   *Summer 2020*||
 |:--------------------------------------: |:----| 
-|**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
-|Evaluation mode |      |                   
+|**Group Number???**|     |                        
+|**party planner (working title)** |    |                       
+|Joel Lehtelä|         |                 
+|Lauri Haverinen|         |                
+|Eetu Huusko|         |                   
+|Evaluation mode = final deliverable |      |                   

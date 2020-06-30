@@ -91,7 +91,8 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: An event manager web API for organizing events. Users can either join the events, unjoin events or create events with each of them having uniqueue id, event id, date, description and participant list. Events are publicly visible, but details of participants are only visible to event organizers (authentication using the secret key). When user creates an event, they receive a secret token that is used to modify the events details and access participant information. When user joins an event, they receive a personal token that must be used to leave (unjoin) the said event in case they decide not to participate after all.
+
 
 ## Main concepts and relations
 ---
@@ -139,7 +140,15 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: The API enables users to create, join and leave (unjoin) events. Stored events can be accessed 
+
+
+The API enables users to store and retrieve files anonymously. The storage contains files e.g. images and vidoes accessible by the id which is defined to grow in increments of one so all the users can easily access the files uploaded by others. The files can only be altered (updated or deleted) if the secret_key matching the one created during the storage of a file is also provided. Users are able to freely comment on files uploaded to the service, enabling interaction around uploded resources. The comments are also mutable, enabling a sort of forum like experience with uploaded files acting as threads. Ids of the stored files increment sequentially, so the "next" and "previous" files can by accessed by adding or subtracting one from the id of the file being accessed. The API also enables commenting for each of the stored files by exposing a separate resource identified by the same id as the file where anyone can POST a text based comment. The comments are also identified by their own id coupled with a secret_key with which a comment can be updated or deleted. The /random resource exposes an easy way of accessing a file from the service, randomly choosing one of the files in the service. The API exposes:
+/file (POST, uploads the file to the service)
+/file/{id}/data (GET, PUT [requires the secret_key], DELETE [requires the secret_key])
+/file/{id}/comments/{id} (POST [only with no id given, post a new comment], GET [with id to get one specific, without id ti retrieve all the comments], PUT [requires the secret_key], DELETE [requires the secret_key])
+and /random (GET)
+resources. 
 
 
 

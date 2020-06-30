@@ -262,8 +262,4 @@ This is an API similar to ours with a lot more resources, but same idea. The API
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Everything|All|2 hours| 

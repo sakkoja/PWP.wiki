@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: An event manager web API for organizing events. Users can either join the events, unjoin events or create events with each of them having uniqueue id, event id, date, location, description and participant list. Events are publicly visible, but details of participants are only visible to event organizers (authentication using the secret key). When user creates an event, they receive a secret token that is used to modify the events details and access participant information. When user joins an event, they receive a personal token that must be used to leave (unjoin) the said event in case they decide not to participate after all.
+:pencil2: An event manager web API for organizing events. Users can either join the events, unjoin events or create events with each of them having uniqueue id, event id, date, location, description and attendee list. Events are publicly visible, but details of attendees are only visible to event organizers (authentication using the secret key). When user creates an event, they receive a secret token that is used to modify the events details and access attendee information. When user joins an event, they receive a personal token that must be used to leave (unjoin) the said event in case they decide not to participate after all.
 
 
 ## Main concepts and relations
@@ -140,7 +140,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: The API enables users to create, join and leave (unjoin) events. Organizers and users can access the events differently. All events are visible to all users, and they are able to join events without authentication. If user wants to leave an event they have already joined, they have to authneticate themeselves using the personal token they received during the regitration. Organizers can access and modify their events and their participant lists by authenticating themeselves with the secret_key that they received when they created the event. Events can only be modified is the user's secret_key matches the one that was created during the event creation. Ids of the created events increment sequentially, so the "next" and "previous" events can be accessed by adding or subtracting one from the id of the event being accessed. The API also enables participating in each of the created events by exposing a separate resource identified by the same id as the event where anyone can POST a registration.
+:pencil2: The API enables users to create, join and leave (unjoin) events. Organizers and users can access the events differently. All events are visible to all users, and they are able to join events without authentication. If user wants to leave an event they have already joined, they have to authneticate themeselves using the personal token they received during the regitration. Organizers can access and modify their events and their attendee lists by authenticating themeselves with the secret_key that they received when they created the event. Events can only be modified is the user's secret_key matches the one that was created during the event creation. Ids of the created events increment sequentially, so the "next" and "previous" events can be accessed by adding or subtracting one from the id of the event being accessed. The API also enables attendee in each of the created events by exposing a separate resource identified by the same id as the event where anyone can POST a registration.
 
 The API exposes:
 
@@ -152,9 +152,9 @@ The API exposes:
 - modify event, requires secret_key
 - remove event, requires secret_key
 
-/event/{id}/participants (GET, PUT, POST, DELETE)
-- get participant list, requires secret_key
-- modify participant list, requires secret_key
+/event/{id}/attendees (GET, PUT, POST, DELETE)
+- get attendee list, requires secret_key
+- modify attendee list, requires secret_key
 - join event, returns user_token
 - unjoin event, requires user_token
 

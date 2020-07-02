@@ -1,7 +1,7 @@
 |**Programmable Web Project** <br/>   *Summer 2020*||
 |:--------------------------------------: |:----| 
 |**Group Number???**|     |                        
-|**party planner (working title)** |    |                       
+|**notikums - event organizing API** |    |                       
 |Joel Lehtelä|         |                 
 |Lauri Haverinen|         |                
 |Eetu Huusko|         |                   

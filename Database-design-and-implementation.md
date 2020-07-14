@@ -112,7 +112,7 @@ Event
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|auto incremented|automatically created id for each event|unique, not nullable|primary key|
 |attendees|list|list items are id's from the Users table, so auto incremented|list of event attendees|nullable|foreign key (user.id)|
-|image|integer|auto incremented|image for event description|nullable|foreign key (images.id)|
+|image_id|integer|auto incremented|image for event description|nullable|foreign key (images.id)|
 |creator_name|string|up to 64 characters|event creator's optional nametag|nullable||
 |creator_token|string|up to 64 characters|automatically created secret token for creator that must be used to edit or delete event|unique, not nullable||
 |title|string|up to 128 characters|title of the event|not nullable||

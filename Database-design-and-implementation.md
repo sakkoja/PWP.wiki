@@ -106,16 +106,47 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 ---
 
-:pencil2: *The table can have the following structure*
+Event
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer|auto incremented|automatically created id for each event|unique, not nullable|primary key|
+|attendees|list|list items are id's from the Users table, so auto incremented|list of event attendees|nullable|foreign key (user.id)|
+|image|integer|auto incremented|image for event description|nullable|foreign key (images.id)|
+|creator_name|string|up to 64 characters|event creator's optional nametag|nullable||
+|creator_token|string|up to 64 characters|automatically created secret token for creator that must be used to edit or delete event|unique, not nullable||
+|title|string|up to 128 characters|title of the event|not nullable||
+|description|string|up to 256 characters|description text for the event|nullable||
+|time|datetime|In ISO 8601 format|time of the event|not nullable||
+|location|string|up to 64 characters|location of the event|not nullable||
+
+---
+
+User: one entry for EACH PARTICIPATION (one person may have multiple entries here)
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|auto incremented|automatically created id for each user|unique, not nullable|primary key|
+|event_id|integer|auto incremented|id of the event the user is participating|nullable|foreign key (event.id)|
+|user_token|string|up to 64 characters|automatically created unique user token that must be used to unparticipate to event|Unique, not nullable||
+|first_name|string|up to 64 characters|user's first name|nullable||
+|last_name|string|up to 64 characters|user's last name|nullable||
+|email|string|up to 64 characters|user's email address|nullable||
+|phone|string|up to 16 characters|user's phone number|nullable||
+
+---
+
+Image
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|auto incremented|automatically created id for each image|unique, not nullable|primary key|
+|path|string|up to 256 characters|image location|not nullable||
+|event||||not nullable|foreign key (event.id)|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+
+---
 
 ## Database implementation
 ---

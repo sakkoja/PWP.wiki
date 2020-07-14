@@ -297,12 +297,7 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: *Write here your text*
 
-Our API meets REST principles, since it uses PUT and DELETE to update and delete values in the database. 
-(addressability, uniform interface, connectedness, statelessness)
-
-
-
-
+Our API meets REST principles. It has multiple resources that use PUT and DELETE to update and delete values in the database, and each resource has their own uri as listed above.
 
 
 ## Resources allocation

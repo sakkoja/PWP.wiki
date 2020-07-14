@@ -111,7 +111,7 @@ Event
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|auto incremented|automatically created id for each event|unique, not nullable|primary key|
-|attendees|list|list items are id's from the Users table, so auto incremented|list of event attendees|nullable|foreign key (user.id)|
+|attendees|list|list items are id's from the Users table, so auto incremented|list of event attendees|not nullable|foreign key (user.id)|
 |image_id|integer|auto incremented|image for event description|nullable|foreign key (images.id)|
 |creator_name|string|up to 64 characters|event creator's optional nametag|nullable||
 |creator_token|string|up to 64 characters|automatically created secret token for creator that must be used to edit or delete event|unique, not nullable||
@@ -127,7 +127,7 @@ User: one entry for EACH PARTICIPATION (one person may have multiple entries her
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|auto incremented|automatically created id for each user|unique, not nullable|primary key|
-|event_id|integer|auto incremented|id of the event the user is participating|nullable|foreign key (event.id)|
+|event_id|integer|auto incremented|id of the event the user is participating|not nullable|foreign key (event.id)|
 |user_token|string|up to 64 characters|automatically created unique user token that must be used to unparticipate to event|Unique, not nullable||
 |first_name|string|up to 64 characters|user's first name|nullable||
 |last_name|string|up to 64 characters|user's last name|nullable||
@@ -142,7 +142,6 @@ Image
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|auto incremented|automatically created id for each image|unique, not nullable|primary key|
 |path|string|up to 256 characters|image location|not nullable||
-|event_id||||not nullable|foreign key (event.id)|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 

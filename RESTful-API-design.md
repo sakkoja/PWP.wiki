@@ -113,13 +113,16 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
-
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
-
+|root|/|api root|
+|event list|/event|list of all future events|
+|event item|/event/{id}|returns information about specific event|
+|attendee list|/event/{id}/attendees|returns attendee list for specific event|
+|event image|/event/{id}/image|return image for specific event|
+|event descrption|/event/{id}/description|returns descrption for the specific event|
+|event location|/event/{id}/location|returns event location|
+|event time|/event/{id}/time|returns event start time|
 
 :pencil2: *Draw here your state machine diagram*
 
@@ -163,12 +166,14 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
-
+|root|X|||||
+|event list|X|||X||
+|event item|X|X|||X|
+|attendee list|X|X||X|X|
+|event image|X|||X|X|
+|event descrption|X|||||
+|event location|X|||||
+|event time|X|||||
 
 
 ## API design
@@ -296,10 +301,8 @@ You can get a maximum of 8.0 points in this section:
 
 
 
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Everything|All|2 hours| 

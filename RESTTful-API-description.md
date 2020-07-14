@@ -144,17 +144,21 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 The API exposes:
 
-/event (POST)
+
+*UPDATED 2020-07-14: added GET to /event*
+
+/event (GET, POST)
+- get list of future events that can be joined
 - create event
 
 /event/{id} (GET, PUT, DELETE)
 - get event
-- modify event, requires secret_key
-- remove event, requires secret_key
+- modify event, requires creator_token
+- remove event, requires creator_token
 
 /event/{id}/attendees (GET, PUT, POST, DELETE)
-- get attendee list, requires secret_key
-- modify attendee list, requires secret_key
+- get attendee list, requires creator_token
+- modify attendee list, requires creator_token
 - join event, returns user_token
 - unjoin event, requires user_token
 

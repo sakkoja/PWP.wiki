@@ -142,7 +142,7 @@ Image
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|auto incremented|automatically created id for each image|unique, not nullable|primary key|
 |path|string|up to 256 characters|image location|not nullable||
-|event||||not nullable|foreign key (event.id)|
+|event_id||||not nullable|foreign key (event.id)|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 

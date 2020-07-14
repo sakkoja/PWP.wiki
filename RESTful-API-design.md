@@ -295,9 +295,12 @@ You can get a maximum of 8.0 points in this section:
 
 ---
 
-
-
 :pencil2: *Write here your text*
+
+Our API meets REST principles, since it uses PUT and DELETE to update and delete values in the database. 
+(addressability, uniform interface, connectedness, statelessness)
+
+
 
 
 

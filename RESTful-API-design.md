@@ -124,7 +124,8 @@ You can get a maximum of 2.5 points after completing this section.
 |event location|/event/{id}/location|returns event location|
 |event time|/event/{id}/time|returns event start time|
 
-:pencil2: *Draw here your state machine diagram*
+The state machine diagram of the API.
+![State machine diagram](uploads/state_machine_diagram.png "API state machine diagram")
 
 
 
@@ -303,4 +304,4 @@ Our API meets REST principles. It has multiple resources that use PUT and DELETE
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Everything|All|2 hours| 
+|Everything|All|5 hours| 

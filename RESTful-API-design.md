@@ -163,8 +163,6 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
-
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |root|X|||||
@@ -247,9 +245,7 @@ You can get a maximum of 13.75 points in this section:
 ---
 
 
-
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
+Link to Apiary documentation: https://notikums.docs.apiary.io/#
 
 
 ## REST conformance
@@ -296,12 +292,12 @@ You can get a maximum of 8.0 points in this section:
 
 ---
 
-:pencil2: *Write here your text*
-
-Our API meets REST principles. It has multiple resources that use PUT and DELETE to update and delete values in the database, and each resource has their own uri as listed above.
+Our API meets REST principles. It has multiple resources utilizing all of the CRUD methods.
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Everything|All|5 hours| 
+|Apiary documentation|Eetu|3h|
+|Apiary documentation, REST conformance|Joel|3h|
+|API design and state machine|Lauri|3h|

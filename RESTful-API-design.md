@@ -300,6 +300,6 @@ Our API meets REST principles. It has multiple resources utilizing all of the CR
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Apiary documentation|Eetu|3h|
-|Apiary documentation, REST conformance|Joel|3h|
-|API design and state machine|Lauri|3h|
+|Apiary documentation|Eetu|6h|
+|Apiary documentation, REST conformance|Joel|6h|
+|API design and state machine|Lauri|6h|

@@ -119,6 +119,7 @@ You can get a maximum of 2.5 points after completing this section.
 |event list|/event|list of all future events|
 |event item|/event/{id}|returns information about specific event|
 |attendee list|/event/{id}/attendees|returns attendee list for specific event|
+|attendee item|/event/{id}/attendees/{attendee_id}|returns information for specific attendee of specific event|
 |event image|/event/{id}/image|return image for specific event|
 |event descrption|/event/{id}/description|returns descrption for the specific event|
 |event location|/event/{id}/location|returns event location|
@@ -168,7 +169,8 @@ ___
 |root|X|||||
 |event list|X|||X||
 |event item|X|X|||X|
-|attendee list|X|X||X|X|
+|attendee list|X|||X||
+|attendee item|X|X|||X|
 |event image|X|||X|X|
 |event descrption|X|||||
 |event location|X|||||

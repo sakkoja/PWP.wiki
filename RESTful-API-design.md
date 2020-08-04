@@ -121,7 +121,7 @@ You can get a maximum of 2.5 points after completing this section.
 |attendee list|/event/{id}/attendees|returns attendee list for specific event|
 |attendee item|/event/{id}/attendees/{attendee_id}|returns information for specific attendee of specific event|
 |event image|/event/{id}/image|return image for specific event|
-|event descrption|/event/{id}/description|returns descrption for the specific event|
+|event description|/event/{id}/description|returns descrption for the specific event|
 |event location|/event/{id}/location|returns event location|
 |event time|/event/{id}/time|returns event start time|
 
@@ -172,7 +172,7 @@ ___
 |attendee list|X|||X||
 |attendee item|X|X|||X|
 |event image|X|||X|X|
-|event descrption|X|||||
+|event description|X|||||
 |event location|X|||||
 |event time|X|||||
 

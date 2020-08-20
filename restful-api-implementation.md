@@ -71,10 +71,17 @@ A list of all implemented resources. Consider that not all resources that you ha
 </details>
 
 ---
-
-
-
-:pencil2: *Write here your text*
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|root|X|||||
+|event list|X|||X||
+|event item|X|X|||X|
+|attendee list|X|||X||
+|attendee item|X|X|||X|
+|event image|X|||X|X|
+|event description|X|||||
+|event location|X|||||
+|event time|X|||||
 
 
 

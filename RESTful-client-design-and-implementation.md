@@ -114,8 +114,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
-
+Our client is a python based event management platform. With our API, the client can easily create and modify events, keep track of the attendees etc. The client makes managing multiple events easy. 
 
 
 ## Client design

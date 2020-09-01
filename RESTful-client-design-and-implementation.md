@@ -119,6 +119,8 @@ Our client is a python based event management platform. With our API, the client
 ![Use case diagram](uploads/usercase.png "Use case diagram")
 
 
+This is a crude diagram of all the possible things you can do with our client. The first rectangle is the client. All of the diamonds starting from the client are the possible options available in the client menu. The arrows leading from the options to the database items have the corresponding methods next to them. If the client retrieves the added or modified item, it is shown as the next step in the diagram.
+
 ## Client design
 ### GUI layout
 
@@ -154,7 +156,9 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+![UI design](uploads/ui.png "UI design")
+
+A very simple design of our command line client and it's initial menu.
 
 ### Screen workflow
 
@@ -191,7 +195,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+![Screen flow](uploads/screen_flow.png "Screen flow")
+
 
 ## Client implementation
 

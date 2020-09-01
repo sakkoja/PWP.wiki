@@ -272,7 +272,14 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+:pencil2: Some pictures of the client in work:
+
+![Client1](uploads/client_screen_1.png "Client1")
+
+![Client2](uploads/client_screen_2.png "Client2")
+
+![Client3](uploads/client_screen_3.png "Client3")
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|

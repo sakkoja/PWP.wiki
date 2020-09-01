@@ -208,9 +208,6 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-
-
+|Unit tests, API testing, API implementation|Eetu|24|
+|Unit tests, API \& db implementation|Joel|24|
+|API & db implementation|Lauri|24|
